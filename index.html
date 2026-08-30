@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Checkout | Payment Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="checkout-container">
+        <!-- लेफ्ट साइड: पेमेंट फॉर्म -->
+        <div class="payment-form-section">
+            <h2>Secure Payment</h2>
+            <form id="paymentForm">
+                <div class="input-group">
+                    <label for="cardName">Cardholder Name</label>
+                    <input type="text" id="cardName" placeholder="John Doe" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="cardNumber">Card Number</label>
+                    <input type="text" id="cardNumber" placeholder="1234 5678 9876 5432" maxlength="19" required>
+                </div>
+
+                <div class="input-row">
+                    <div class="input-group">
+                        <label for="expiry">Expiry Date</label>
+                        <input type="text" id="expiry" placeholder="MM/YY" maxlength="5" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="cvv">CVV</label>
+                        <input type="password" id="cvv" placeholder="123" maxlength="3" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="pay-btn">Pay Now</button>
+            </form>
+        </div>
+
+        <!-- राइट साइड: आर्डर की समरी और कीमत -->
+        <div class="order-summary-section">
+            <h3>Order Summary</h3>
+            <div class="summary-item">
+                <span>Premium Course Subscription</span>
+                <span>$99.00</span>
+            </div>
+            <div class="summary-item">
+                <span>Platform Tax (5%)</span>
+                <span>$4.95</span>
+            </div>
+            <hr>
+            <div class="summary-total">
+                <span>Total Amount</span>
+                <strong>$103.95</strong>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
